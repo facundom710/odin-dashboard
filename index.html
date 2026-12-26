@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Dashboard</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <input class="search-bar" type="search" placeholder="Search products, orders, staff..."/>
+            <button class="notis" aria-label="Notifications" title="Notifications">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>bell-badge-outline</title><path d="M19 17V11.8C18.5 11.9 18 12 17.5 12H17V18H7V11C7 8.2 9.2 6 12 6C12.1 4.7 12.7 3.6 13.5 2.7C13.2 2.3 12.6 2 12 2C10.9 2 10 2.9 10 4V4.3C7 5.2 5 7.9 5 11V17L3 19V20H21V19L19 17M10 21C10 22.1 10.9 23 12 23S14 22.1 14 21H10M21 6.5C21 8.4 19.4 10 17.5 10S14 8.4 14 6.5 15.6 3 17.5 3 21 4.6 21 6.5" /></svg>
+            </button>
+            <button class="messages" aria-label="Messages" title="Messages">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"><title>email-outline</title><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg>
+            </button>
+        </nav>
+    </header>
+
+    <aside>
+        <div class="logo-container">
+            <div class="logo-mark">D</div>
+            <span class="logo-text">Dashboard</span>
+        </div>
+        <nav class="dashboard-nav">
+            <div class="btn-container main-btns">
+                <button class="btn home-btn">Home</button>
+                <button class="btn tasks-btn">Tasks</button>
+                <button class="btn sales-btn">Sales Report</button>
+                <button class="btn inv-btn">Inventory History</button>
+                <button class="btn staff-btn">Staff</button>
+                <button class="btn logs-btn">Logs History</button>
+            </div>
+
+            <div class="btn-container scnd-btns">
+                <button class="btn settings-btn">Settings</button>
+                <button class="btn privacy-btn">Privacy</button>
+                <button class="btn support-btn">Support</button>
+            </div>
+        </nav>
+        
+        <div class="account-settings">
+            <div class="avatar">JD</div>
+            <p class="account-name">John Doe</p>
+            <button class="account-more" aria-label="Account options">⋯</button>
+        </div>
+    </aside>
+
+    <main>
+        <section class="low-stock">
+            <div class="section-header">
+                <h1>Low Stock Products</h1>
+                <p class="section-subtitle">Items below minimum inventory level</p>
+            </div>
+
+            <div class="products">
+                <article>
+                    <h3>Milk</h3>
+                    <p><span class="stock-label">Stock:</span> <span class="stock-value">15 units</span> <span class="stock-min">(Min: 50)</span></p>
+                </article>
+
+                <article>
+                    <h3>Premium Rice</h3>
+                    <p><span class="stock-label">Stock:</span> <span class="stock-value">15 units</span> <span class="stock-min">(Min: 50)</span></p>
+                </article>
+
+                <article>
+                    <h3>Extra Virgin Olive Oil</h3>
+                    <p><span class="stock-label">Stock:</span> <span class="stock-value">15 units</span> <span class="stock-min">(Min: 50)</span></p>
+                </article>
+
+                <article>
+                    <h3>Noodles</h3>
+                    <p><span class="stock-label">Stock:</span> <span class="stock-value">15 units</span> <span class="stock-min">(Min: 50)</span></p>
+                </article>
+
+                <article>
+                    <h3>Tomato Sauce</h3>
+                    <p><span class="stock-label">Stock:</span> <span class="stock-value">15 units</span> <span class="stock-min">(Min: 50)</span></p>
+                </article>
+
+                <article>
+                    <h3>Peas</h3>
+                    <p><span class="stock-label">Stock:</span> <span class="stock-value">15 units</span> <span class="stock-min">(Min: 50)</span></p>
+                </article>
+            </div>
+        </section>
+
+        <section class="daily-metrics">
+            <h2>Daily Metrics</h2>
+            <div class="metrics-card">
+                <p><span class="metric-label">Total Sales Today</span><span class="metric-value">$1,250</span></p>
+                <p><span class="metric-label">New Premium Customers</span><span class="metric-value">50</span></p>
+                <p><span class="metric-label">Pending Orders</span><span class="metric-value">12</span></p>
+                <p><span class="metric-label">Total Stock</span><span class="metric-value">4,500 items</span></p>
+                <p><span class="metric-label">Out of Stock Items</span><span class="metric-value metric-value--alert">6</span></p>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
