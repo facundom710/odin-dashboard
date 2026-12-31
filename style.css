@@ -94,6 +94,7 @@ p {
 
   --warning: #d89b6a;
   --danger: #d97a73;
+  --success: #7fb08a;
 
   --radius: 8px;
   --radius-sm: 6px;
@@ -401,7 +402,9 @@ main {
   font-size: 0.875rem;
 }
 
-.daily-metrics h2 {
+.daily-metrics h2,
+.recent-orders h2,
+.recent-activity h2 {
   font-size: 0.95rem;
   font-weight: 600;
   color: var(--text);
@@ -518,6 +521,115 @@ article p {
 
 .metric-value--alert {
   color: var(--danger);
+}
+
+/* ===================== RECENT ORDERS ===================== */
+.recent-orders {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.table-wrapper {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  min-width: 480px;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 0.8rem 1.1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+  white-space: nowrap;
+}
+
+.orders-table thead th {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.orders-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.orders-table tbody tr:hover {
+  background-color: var(--bg-surface-hover);
+}
+
+.orders-table .num-col {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.order-id {
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.order-status {
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.order-status--pending {
+  color: var(--warning);
+}
+
+.order-status--shipped {
+  color: var(--text-secondary);
+}
+
+.order-status--delivered {
+  color: var(--success);
+}
+
+/* ===================== RECENT ACTIVITY ===================== */
+.recent-activity {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.activity-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.activity-card li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.85rem 1.1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.activity-card li:last-child {
+  border-bottom: none;
+}
+
+.activity-text {
+  font-size: 0.875rem;
+  color: var(--text);
+  line-height: 1.4;
+}
+
+.activity-time {
+  font-size: 0.78rem;
+  color: var(--text-muted);
 }
 
 /* ===================== RESPONSIVE ===================== */
