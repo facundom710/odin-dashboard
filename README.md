@@ -1,33 +1,47 @@
 # Admin Dashboard
 
-A simple frontend admin dashboard built as part of **The Odin Project** curriculum. The main goal of this project is to practice and experiment with combining **CSS Grid** and **Flexbox** to create a clean, responsive layout.
+A simple frontend admin dashboard built as part of **The Odin Project** curriculum. The main goal of this project is to practice combining **CSS Grid** and **Flexbox** to build a clean, responsive layout without JavaScript.
 
 ## Overview
 
-The interface represents an inventory-focused dashboard featuring a dark, minimal theme. It includes:
+The dashboard simulates an inventory management interface with a minimal dark theme:
 
-- **Header**: Search bar and quick-action buttons for notifications and messages.
-- **Sidebar**: Navigation menu split into primary and secondary sections, plus a user account footer.
+- **Header**: Search bar, notification and message icon buttons, and a mobile menu toggle.
+- **Sidebar**: Primary and secondary navigation links plus a user account footer. On screens `≤ 900px`, it turns into a CSS-only slide-over drawer.
 - **Main Content**:
-  - **Low Stock Products**: A responsive grid of product cards highlighting items below their minimum inventory level.
-  - **Daily Metrics**: A summary panel displaying key daily figures.
+  - **Low Stock Products**: Product cards highlighting low, critical, and out-of-stock items.
+  - **Daily Metrics**: Summary panel with key daily figures.
+  - **Recent Orders**: Responsive data table tracking order statuses (`Pending`, `Shipped`, `Delivered`).
+  - **Recent Activity**: Chronological list of recent store events.
 
 ## Built With
 
-- **HTML5** — semantic structure (`header`, `aside`, `nav`, `main`, `section`, `article`)
-- **CSS3** — CSS Grid, Flexbox, custom properties, and responsive media queries
+- **HTML5**: Semantic elements, tables, and inline SVGs.
+- **CSS3**: CSS Grid, Flexbox, custom properties, advanced selectors, positioning, CSS functions (`minmax()`, `repeat()`, `min()`), and media queries.
 
-## What I Practiced
+## Concepts Practiced
 
-- Structuring the overall page shell (`aside`, `header`, `main`) with **CSS Grid**.
-- Aligning navigation items, header controls, cards, and metric rows with **Flexbox**.
-- Adapting the layout cleanly across desktop, tablet, and mobile viewports.
-- Building a restrained, readable dark theme using CSS custom properties.
+- **CSS Grid & Flexbox together**: Grid for the page shell (`aside`, `header`, `main`), main content areas, and product card grid; Flexbox for navigation groups, header controls, cards, and metric rows.
+- **Intermediate HTML**: Inline SVGs (`fill: currentColor`) and structured data tables.
+- **Intermediate CSS**:
+  - Base reset and `box-sizing: border-box`
+  - Custom properties (`:root`) for theme tokens
+  - Advanced selectors (`~`, `:checked`, `:focus-visible`, `:last-child`) for the CSS-only mobile drawer
+  - Fixed positioning and `z-index` layering for the drawer and backdrop
+  - Responsive layout with `minmax()`, `min()`, and media queries
 
 ## Project Structure
 
-odin-dashboard/ 
-├── index.html 
-├── style.css 
-├── script.js 
+```text
+odin-dashboard/
+├── index.html
+├── style.css
+├── README.md
 └── assets/
+    └── icons/
+        └── menu.svg
+```
+
+## Credits
+
+All icons used in this project (both inline SVGs and files in `assets/icons/`) come from [Material Design Icons](https://pictogrammers.com/library/mdi/) and are used under the terms of the [Pictogrammers license](https://pictogrammers.com/docs/general/license/).
