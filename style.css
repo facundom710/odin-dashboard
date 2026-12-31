@@ -437,6 +437,10 @@ article p {
   font-weight: 500;
 }
 
+.stock-value--critical {
+  color: var(--danger);
+}
+
 .stock-min {
   color: var(--text-muted);
   font-size: 0.82rem;
